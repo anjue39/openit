@@ -1,6 +1,6 @@
 tqdm~=4.67.3
 requests~=2.34.2
-PyYAML==6.0.3
+PyYAML==6.0.4
 maxminddb~=3.0.0
 setuptools~=82.0.1
 emoji-country-flag~=2.1.0
